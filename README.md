@@ -137,21 +137,8 @@ The model uses **MFCC (Mel-Frequency Cepstral Coefficients)** as the primary fea
 
 ### Supported Emotions
 The model recognizes various emotions (specific classes depend on training data):
-- Typically includes: Angry, Happy, Sad, Neutral, Surprised, etc.
+Emotions included : Angry, Happy, Sad, Neutral, Surprised, Disgust.
 
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is open source and available under the MIT License.
 
 ## 👤 Author
 
@@ -159,15 +146,5 @@ This project is open source and available under the MIT License.
 
 ---
 
-**Note**: Ensure you have a trained model and label encoder file in the `model/` directory before running the application. The current setup expects a pre-trained TensorFlow/Keras model.
 
-## 🐛 Troubleshooting
 
-### Common Issues
-
-- **ModuleNotFoundError**: Make sure all dependencies in `requirements.txt` are installed
-- **Model not found**: Verify that model files exist in the `model/` directory
-- **Microphone issues**: Check browser permissions for microphone access
-- **Audio format errors**: Ensure audio files are in WAV format
-
-For more help, please open an issue on GitHub.
