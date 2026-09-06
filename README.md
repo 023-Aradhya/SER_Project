@@ -2,17 +2,6 @@
 
 A deep learning project that recognizes emotions from speech audio. This application uses neural networks to analyze audio features and predict the emotional state of a speaker.
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Installation](#installation)
-- [Project Structure](#project-structure)
-- [Usage](#usage)
-- [Technologies Used](#technologies-used)
-- [Model Details](#model-details)
-- [Contributing](#contributing)
-
 ## 🎯 Overview
 
 Speech Emotion Recognition (SER) is an AI-powered application that analyzes audio recordings and predicts the emotion being expressed by the speaker. The project includes two interfaces:
